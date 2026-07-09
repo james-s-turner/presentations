@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>The Development Lifecycle</title>
+<title>Graeme Cox Evolve 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -247,17 +247,139 @@
     color: var(--ink-soft);
     margin-top: 6px;
   }
+
+  /* ---------- exec-spec intro slide ---------- */
+  .exec-intro {
+    max-width: 940px;
+    margin: 48px auto 0;
+    text-align: center;
+    padding-bottom: 40px;
+    animation: rise 0.6s ease-out both;
+  }
+
+  .exec-intro .lead {
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    font-size: clamp(28px, 4.2vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .exec-intro .lead em {
+    font-style: normal;
+    color: var(--accent);
+    text-shadow: var(--glow);
+  }
+
+  .exec-intro .lead-sub {
+    margin-top: 26px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    font-size: clamp(16px, 2vw, 22px);
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- historical-name badges ---------- */
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 24px 28px;
+    max-width: 1060px;
+    margin: 44px auto 0;
+    padding-bottom: 56px;
+  }
+
+  .badge {
+    --a: 0deg;
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 22px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    transform: rotate(var(--a));
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .badge:hover { transform: rotate(0deg) translateY(-4px) scale(1.04); }
+
+  .badge .acr {
+    font-size: clamp(17px, 2.1vw, 25px);
+    letter-spacing: 0.01em;
+    color: var(--ink);
+  }
+
+  .badge .full {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    color: var(--ink-soft);
+  }
+
+  .badge.b-core {
+    border-color: rgba(59, 130, 246, 0.4);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4), 0 0 22px rgba(59, 130, 246, 0.12);
+  }
+  .badge.b-core .acr { color: #93b4fb; }
+
+  .badge.b-related {
+    border-color: rgba(52, 211, 153, 0.4);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4), 0 0 22px rgba(52, 211, 153, 0.12);
+  }
+  .badge.b-related .acr { color: var(--leaf); }
+
+  .badge.b-tool {
+    border-color: rgba(251, 191, 36, 0.4);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4), 0 0 22px rgba(251, 191, 36, 0.12);
+  }
+  .badge.b-tool .acr { color: var(--gold); }
+
+  /* ---------- slide 5 : image gallery ---------- */
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1600px;
+    margin: 24px auto 0;
+    padding-bottom: 40px;
+    animation: rise 0.6s ease-out both;
+  }
+
+  .gallery img {
+    max-width: 22%;
+    max-height: 82vh;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  }
+
+  .gallery img:first-child {
+    max-width: 74%;
+    max-height: 92vh;
+  }
 </style>
 </head>
 <body>
 
   <div class="nav">
-    <span class="slide-count" id="slideCount">1 / 3</span>
+    <span class="slide-count" id="slideCount">1 / 4</span>
     <button id="backBtn" type="button" disabled>← Back</button>
     <button id="nextBtn" type="button">Next →</button>
   </div>
 
-  <h1>The Development <em>Lifecycle</em></h1>
+  <h1 id="title">Initial Development <em>Unicycle</em></h1>
 
   <div class="slides">
 
@@ -265,7 +387,7 @@
     <!-- SLIDE 1 : spec and tests as separate artifacts                   -->
     <!-- ================================================================ -->
     <section class="slide" id="slide1">
-      <div class="sub">spec → code &amp; tests → build → artifacts → deploy → repeat</div>
+      <div class="sub">spec → code &amp; tests → build → artifacts → deploy</div>
       <svg viewBox="0 0 1280 590" role="img"
            aria-label="Pipeline diagram: a specification flows into a developer and AI, who produce code and tests; the build consumes code and tests and produces artifacts, which are deployed; feedback from deployment loops back to the next spec">
         <defs>
@@ -277,6 +399,9 @@
           </marker>
           <marker id="arrow-leaf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
             <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+          </marker>
+          <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/>
           </marker>
         </defs>
 
@@ -308,8 +433,8 @@
           <line x1="-34" y1="16" x2="34" y2="16" stroke="#9ca3b3" stroke-width="2" stroke-linecap="round"/>
           <line x1="-34" y1="32" x2="18" y2="32" stroke="#9ca3b3" stroke-width="2" stroke-linecap="round"/>
           <line x1="-34" y1="48" x2="10" y2="48" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
-          <text x="0" y="98" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2" fill="#cdd2dd">SPEC</text>
-          <text x="0" y="118" text-anchor="middle" font-size="11" fill="#9ca3b3">product owner</text>
+          <text x="0" y="98" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2" fill="#cdd2dd"><tspan x="0">Natural Language</tspan><tspan x="0" dy="18">Specification</tspan></text>
+          <text x="0" y="138" text-anchor="middle" font-size="11" fill="#9ca3b3">product owner</text>
         </g>
 
         <!-- ============ DEVELOPER + AI ============ -->
@@ -418,12 +543,31 @@
           <text x="0" y="118" text-anchor="middle" font-size="11" fill="#9ca3b3">to production</text>
         </g>
 
-        <!-- ============ FEEDBACK LOOP: deploy -> spec ============ -->
-        <path class="flow" d="M 1218 412 L 1218 496 Q 1218 522 1192 522 L 126 522 Q 100 522 100 496 L 100 424"
-              fill="none" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow-accent)"/>
-        <rect x="510" y="508" width="300" height="28" fill="#0a0a0c"/>
-        <text x="660" y="527" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#3b82f6">↻ FEEDBACK · NEXT SPEC</text>
       </svg>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE : executable specifications (divider)                      -->
+    <!-- ================================================================ -->
+    <section class="slide inactive" id="slideExec">
+      <div class="sub">the spec and the tests become one artifact</div>
+      <div class="badges">
+        <!-- core / most common -->
+        <div class="badge b-core" style="--a:-7deg"><span class="acr">BDD</span><span class="full">Behaviour-Driven Development</span></div>
+        <div class="badge b-core" style="--a:5deg"><span class="acr">ATDD</span><span class="full">Acceptance Test-Driven Development</span></div>
+        <div class="badge b-core" style="--a:-4deg"><span class="acr">TDD</span><span class="full">Test-Driven Development</span></div>
+        <div class="badge b-core" style="--a:6deg"><span class="acr">Specification by Example</span></div>
+        <!-- closely related / overlapping -->
+        <div class="badge b-related" style="--a:4deg"><span class="acr">Executable Specifications</span></div>
+        <div class="badge b-related" style="--a:-6deg"><span class="acr">Living Documentation</span></div>
+        <div class="badge b-related" style="--a:7deg"><span class="acr">Example-Driven Development</span></div>
+        <div class="badge b-related" style="--a:-3deg"><span class="acr">Example Mapping</span></div>
+        <div class="badge b-related" style="--a:5deg"><span class="acr">Acceptance Testing</span></div>
+        <!-- tool-associated shorthand -->
+        <div class="badge b-tool" style="--a:-5deg"><span class="acr">Story Testing</span></div>
+        <div class="badge b-tool" style="--a:8deg"><span class="acr">Gherkin / Cucumber</span></div>
+        <div class="badge b-tool" style="--a:-8deg"><span class="acr">Keyword-Driven Testing</span></div>
+      </div>
     </section>
 
     <!-- ================================================================ -->
@@ -452,7 +596,7 @@
         <path class="flow" d="M 110 192 L 110 116 Q 110 90 136 90 L 859 90 Q 885 90 885 116 L 885 212"
               fill="none" stroke="#34d399" stroke-width="3" marker-end="url(#arrow-leaf)"/>
         <rect x="350" y="76" width="300" height="28" fill="#0a0a0c"/>
-        <text x="500" y="95" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#34d399">RUNS AS THE TESTS</text>
+        <text x="500" y="95" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#34d399">Run The Tests</text>
 
         <!-- ============ EXECUTABLE SPEC ============ -->
         <g transform="translate(110 280)">
@@ -560,6 +704,14 @@
           <text x="0" y="118" text-anchor="middle" font-size="11" fill="#9ca3b3">to production</text>
         </g>
 
+        <!-- ============ LOOP BACK: build -> code & spec (over the top) ============ -->
+        <!-- rail from build, branching down into the spec.feature icon -->
+        <path class="flow" d="M 860 218 L 860 152 Q 860 140 848 140 L 152 140 Q 140 140 140 152 L 140 190"
+              fill="none" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrow-gold)"/>
+        <!-- branch down into code -->
+        <path class="flow" d="M 635 140 L 635 224"
+              fill="none" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrow-gold)"/>
+
         <!-- ============ FEEDBACK LOOP: deploy -> spec ============ -->
         <path class="flow" d="M 1218 412 L 1218 496 Q 1218 522 1192 522 L 136 522 Q 110 522 110 496 L 110 448"
               fill="none" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow-accent)"/>
@@ -572,24 +724,34 @@
     <!-- SLIDE 3 : properties of a good executable spec                   -->
     <!-- ================================================================ -->
     <section class="slide inactive" id="slide3">
-      <div class="sub">properties of a good executable spec</div>
       <div class="props">
-        <div class="prop">
+        <div class="prop revealed">
           <div class="prop-num">1</div>
           <div class="prop-text">Understandable by a human <small>a domain expert can read it</small></div>
         </div>
-        <div class="prop">
+        <div class="prop revealed">
           <div class="prop-num">2</div>
           <div class="prop-text">Defines behaviour <small>no implementation details</small></div>
         </div>
-        <div class="prop">
+        <div class="prop revealed">
           <div class="prop-num">3</div>
           <div class="prop-text">Easily debuggable <small>fluent style, not GWT</small></div>
         </div>
-        <div class="prop">
+        <div class="prop revealed">
           <div class="prop-num">4</div>
           <div class="prop-text">Implemented as a DSL <small>Domain Specific Language</small></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SLIDE 5 : reference images                                       -->
+    <!-- ================================================================ -->
+    <section class="slide inactive" id="slide5">
+      <div class="sub">Beyond Autopilot: A Field Report from the Agentic Era</div>
+      <div class="gallery">
+        <img src="dumbell.jpeg" alt="Dumbell" />
+        <img src="playbook.jpeg" alt="Playbook" />
       </div>
     </section>
   </div>
@@ -597,59 +759,47 @@
   <script>
     const slides = [
       document.getElementById("slide1"),
+      document.getElementById("slideExec"),
       document.getElementById("slide2"),
       document.getElementById("slide3"),
+      document.getElementById("slide5"),
     ];
-    const props = [...document.querySelectorAll("#slide3 .prop")];
     const nextBtn = document.getElementById("nextBtn");
     const backBtn = document.getElementById("backBtn");
     const slideCount = document.getElementById("slideCount");
-    const PROPS_SLIDE = 2;
+    const title = document.getElementById("title");
+    const titles = [
+      'Initial Development <em>Unicycle</em>',
+      'Executable <em>Specifications</em>',
+      'TDD <em>Cycle</em>',
+      'Properties of a good <em>Executable</em> spec',
+      'Graeme Cox <em>Evolve 2026</em>',
+    ];
     let current = 0;
-    let revealed = 0;
 
     function showSlide() {
       slides.forEach((slide, i) => {
         slide.classList.toggle("inactive", i !== current);
         slide.classList.toggle("before", i < current);
       });
-      const allRevealed = current === PROPS_SLIDE && revealed === props.length;
-      nextBtn.textContent = allRevealed ? "↻ Restart" : "Next →";
+      title.innerHTML = titles[current];
+      nextBtn.textContent = current === slides.length - 1 ? "↻ Restart" : "Next →";
       backBtn.disabled = current === 0;
       slideCount.textContent = `${current + 1} / ${slides.length}`;
     }
 
     function advance() {
-      // on the properties slide, reveal one line per click before moving on
-      if (current === PROPS_SLIDE && revealed < props.length) {
-        props[revealed].classList.add("revealed");
-        revealed += 1;
-        if (revealed === props.length) nextBtn.textContent = "↻ Restart";
-        return;
-      }
-
       current = (current + 1) % slides.length;
-      if (current !== PROPS_SLIDE) {
-        revealed = 0;
-        props.forEach((p) => p.classList.remove("revealed"));
-      }
       showSlide();
     }
 
     function goBack() {
-      // on the properties slide, hide the last revealed line first
-      if (current === PROPS_SLIDE && revealed > 0) {
-        revealed -= 1;
-        props[revealed].classList.remove("revealed");
-        nextBtn.textContent = "Next →";
-        return;
-      }
-
       if (current === 0) return;
       current -= 1;
       showSlide();
     }
 
+    showSlide();
     nextBtn.addEventListener("click", advance);
     backBtn.addEventListener("click", goBack);
     document.addEventListener("keydown", (e) => {
