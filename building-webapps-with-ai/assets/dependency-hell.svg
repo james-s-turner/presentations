@@ -1,0 +1,121 @@
+<svg viewBox="0 0 1280 680" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Two dozen software modules wired together by a tangle of dependency arrows, several of them circular">
+
+  <defs>
+    <marker id="dh-arw" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto">
+      <path d="M0,0 L7.5,3 L0,6 Z" fill="#8fa9bf"/>
+    </marker>
+    <marker id="dh-arw-red" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto">
+      <path d="M0,0 L7.5,3 L0,6 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <g fill="none">
+    <path d="M 205.5 97.2 Q 367.9 115.0 519.6 240.7" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 205.5 108.3 Q 545.5 194.7 721.5 553.0" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 332.1 114.0 Q 270.8 225.0 193.9 244.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 470.9 117.4 Q 442.2 129.4 408.7 114.0" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 537.8 117.4 Q 533.6 376.6 707.6 553.0" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 808.9 80.2 Q 979.0 64.3 1124.0 215.3" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 705.7 115.3 Q 481.2 354.7 197.1 403.8" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 737.2 115.3 Q 784.2 364.9 933.3 562.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 873.2 72.8 Q 745.0 35.4 615.3 69.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 873.2 111.2 Q 588.3 170.2 348.8 395.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1080.9 109.5 Q 653.8 322.8 193.9 272.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1118.7 109.5 Q 924.2 407.1 613.1 428.6" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 1080.3 109.5 Q 774.0 260.7 552.9 557.4" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1127.9 109.5 Q 1030.8 407.4 782.9 553.0" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 151.9 236.3 Q 302.2 115.9 461.3 98.1" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 176.2 236.3 Q 521.1 73.4 866.3 214.1" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 318.3 214.8 Q 256.4 135.5 205.0 116.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 417.2 221.2 Q 637.5 159.3 858.0 220.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 516.7 240.7 Q 364.0 124.2 205.5 100.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 566.0 240.7 Q 609.1 145.0 672.3 115.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 591.2 240.7 Q 731.9 136.4 873.2 109.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 508.3 296.7 Q 369.1 383.2 348.0 570.8" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 773.3 230.9 Q 905.6 90.2 1060.0 84.4" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 784.5 286.9 Q 915.1 384.2 949.2 562.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 886.8 214.1 Q 558.8 23.5 205.5 77.0" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1117.8 271.3 Q 883.9 469.1 613.1 441.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1111.6 271.3 Q 784.7 504.4 421.9 582.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1118.7 271.3 Q 991.3 382.0 959.5 562.2" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 160.0 389.1 Q 577.9 95.7 1060.0 83.5" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 173.8 445.1 Q 409.3 568.0 658.2 577.9" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 242.0 403.2 Q 183.3 387.9 131.9 292.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 373.4 451.3 Q 425.1 477.9 465.4 461.9" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 396.0 448.1 Q 631.6 524.1 869.0 452.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 613.1 415.8 Q 825.8 365.6 937.3 123.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 548.4 405.9 Q 597.6 293.5 669.9 276.7" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 613.1 418.3 Q 885.7 363.0 1127.1 561.8" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 674.9 400.3 Q 531.8 341.1 391.4 395.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 912.7 400.9 Q 784.1 292.5 739.0 115.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 872.0 456.9 Q 530.7 586.0 188.1 445.1" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1071.6 411.4 Q 600.8 370.2 175.5 116.7" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1129.5 390.1 Q 928.5 95.7 615.3 90.7" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 1103.6 390.1 Q 666.1 117.8 193.9 243.8" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 222.9 598.9 Q 675.7 551.7 933.3 123.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 170.4 578.9 Q 387.1 330.4 669.9 274.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 318.7 570.8 Q 143.3 383.3 129.9 116.7" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 310.4 570.8 Q 180.8 465.7 125.8 292.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 367.9 570.8 Q 576.8 316.0 858.0 258.0" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 367.8 570.8 Q 657.9 217.0 1073.9 239.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 581.0 557.4 Q 829.1 415.4 939.6 123.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 455.1 576.7 Q 302.4 559.3 156.0 445.1" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 726.1 553.0 Q 655.2 334.7 723.2 115.3" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 764.1 553.0 Q 908.0 413.4 1071.6 416.6" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 658.2 556.6 Q 435.8 486.1 213.1 578.9" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 662.7 553.0 Q 632.8 541.4 596.1 557.4" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 927.8 562.2 Q 752.8 378.8 733.9 115.3" stroke="#c0392b" stroke-width="2.4" opacity=".95" marker-end="url(#dh-arw-red)"/>
+    <path d="M 962.8 562.2 Q 1027.7 342.0 959.0 123.2" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+    <path d="M 1110.1 561.8 Q 869.1 429.5 613.1 432.9" stroke="#8fa9bf" stroke-width="1.5" opacity=".75" marker-end="url(#dh-arw)"/>
+  </g>
+  <g>
+    <rect x="54.5" y="63.7" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="128.5" y="88.7" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">auth</text>
+    <rect x="273.6" y="61.0" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="347.6" y="86.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">users</text>
+    <rect x="464.3" y="64.4" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="538.3" y="89.4" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">orders</text>
+    <rect x="657.9" y="62.3" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="731.9" y="87.3" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">cart</text>
+    <rect x="876.2" y="70.2" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="950.2" y="95.2" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">billing</text>
+    <rect x="1063.0" y="56.5" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="1137.0" y="81.5" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">pricing</text>
+    <rect x="42.9" y="239.3" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="116.9" y="264.3" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">catalog</text>
+    <rect x="266.2" y="217.8" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="340.2" y="242.8" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">search</text>
+    <rect x="479.4" y="243.7" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="553.4" y="268.7" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">stock</text>
+    <rect x="672.9" y="233.9" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="746.9" y="258.9" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">tax</text>
+    <rect x="861.0" y="217.1" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="935.0" y="242.1" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">invoice</text>
+    <rect x="1076.9" y="218.3" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="1150.9" y="243.3" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">payments</text>
+    <rect x="46.1" y="392.1" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="120.1" y="417.1" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">email</text>
+    <rect x="245.0" y="398.3" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="319.0" y="423.3" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">notify</text>
+    <rect x="462.1" y="408.9" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="536.1" y="433.9" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">queue</text>
+    <rect x="668.6" y="403.3" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="742.6" y="428.3" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">audit</text>
+    <rect x="872.0" y="403.9" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="946.0" y="428.9" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">reports</text>
+    <rect x="1074.6" y="393.1" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="1148.6" y="418.1" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">pdf</text>
+    <rect x="71.9" y="581.9" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="145.9" y="606.9" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">config</text>
+    <rect x="270.9" y="573.8" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="344.9" y="598.8" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">utils</text>
+    <rect x="458.1" y="560.4" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="532.1" y="585.4" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">logger</text>
+    <rect x="661.2" y="556.0" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="735.2" y="581.0" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">cache</text>
+    <rect x="880.5" y="565.2" width="148" height="50" rx="7" fill="#fdf1ef" stroke="#c0392b" stroke-width="2.2"/>
+    <text x="954.5" y="590.2" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#c0392b">db</text>
+    <rect x="1087.1" y="564.8" width="148" height="50" rx="7" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.2"/>
+    <text x="1161.1" y="589.8" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="700" fill="#23303a">api</text>
+  </g>
+</svg>

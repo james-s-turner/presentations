@@ -1,0 +1,142 @@
+<svg viewBox="0 0 1320 680" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#278FD8"/>
+    </marker>
+    <marker id="arwg" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#2E9E8E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1320" height="680" fill="#ffffff"/>
+
+  <!-- dividers between the three approaches -->
+  <line x1="440" y1="24" x2="440" y2="662" stroke="#dbe6f0" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="880" y1="24" x2="880" y2="662" stroke="#dbe6f0" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- ==================== 1. SINGLE-PAGE APP ==================== -->
+  <text x="220" y="30" fill="#397BB8" font-size="23" font-weight="bold" text-anchor="middle">Single-Page App</text>
+
+  <rect x="40" y="52" width="360" height="150" rx="8" fill="#ffffff" stroke="#9aa7b2" stroke-width="2"/>
+  <path d="M40,60 a8,8 0 0 1 8,-8 h344 a8,8 0 0 1 8,8 v20 h-360 z" fill="#eef4fa"/>
+  <line x1="40" y1="80" x2="400" y2="80" stroke="#9aa7b2" stroke-width="1.5"/>
+  <g fill="#9aa7b2"><circle cx="56" cy="66" r="4"/><circle cx="70" cy="66" r="4"/><circle cx="84" cy="66" r="4"/></g>
+
+  <rect x="52" y="92" width="68" height="98" rx="5" fill="#eaf2fa" stroke="#dbe6f0"/>
+  <g fill="#c3d5e6"><rect x="62" y="102" width="48" height="8" rx="4"/><rect x="62" y="118" width="48" height="8" rx="4"/><rect x="62" y="134" width="34" height="8" rx="4"/></g>
+  <rect x="132" y="92" width="120" height="44" rx="5" fill="#f5f9fc" stroke="#dbe6f0"/>
+  <rect x="262" y="92" width="120" height="44" rx="5" fill="#f5f9fc" stroke="#dbe6f0"/>
+  <rect x="132" y="146" width="250" height="44" rx="5" fill="#f5f9fc" stroke="#dbe6f0"/>
+  <text x="192" y="120" fill="#397BB8" font-size="15" text-anchor="middle">£ 1,240</text>
+  <text x="322" y="120" fill="#397BB8" font-size="15" text-anchor="middle">18 orders</text>
+  <text x="257" y="173" fill="#5b6b78" font-size="13" text-anchor="middle">re-renders in place — no page reload</text>
+
+  <text x="40" y="230" fill="#23303a" font-size="16" font-weight="bold">Browser</text>
+  <rect x="290" y="212" width="110" height="26" rx="13" fill="#278FD8"/>
+  <text x="345" y="230" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">JS runs here</text>
+
+  <line x1="150" y1="246" x2="150" y2="312" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <line x1="290" y1="312" x2="290" y2="246" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <text x="220" y="270" fill="#0097A7" font-size="15" font-weight="bold" text-anchor="middle">GET /api/orders</text>
+  <text x="220" y="292" fill="#5b6b78" font-size="15" text-anchor="middle">JSON data</text>
+
+  <rect x="70" y="320" width="300" height="76" rx="8" fill="#397BB8"/>
+  <text x="220" y="350" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">API Server</text>
+  <text x="220" y="374" fill="#d6e6f5" font-size="14" text-anchor="middle">returns data, not markup</text>
+
+  <line x1="220" y1="404" x2="220" y2="586" stroke="#2E9E8E" stroke-width="3" marker-end="url(#arwg)"/>
+  <text x="234" y="500" fill="#2E9E8E" font-size="15" font-weight="bold">queries</text>
+
+  <path d="M145,590 v56 a75,16 0 0 0 150,0 v-56 z" fill="#e8f4f2" stroke="#2E9E8E" stroke-width="2"/>
+  <ellipse cx="220" cy="590" rx="75" ry="16" fill="#ffffff" stroke="#2E9E8E" stroke-width="2"/>
+  <text x="220" y="634" fill="#23303a" font-size="17" font-weight="bold" text-anchor="middle">Database</text>
+
+  <!-- ============ 2. SERVER-RENDERED, SQL IN THE TEMPLATE ============ -->
+  <text x="660" y="30" fill="#397BB8" font-size="23" font-weight="bold" text-anchor="middle">Server-Rendered — SQL in the page</text>
+
+  <rect x="480" y="52" width="360" height="150" rx="8" fill="#ffffff" stroke="#9aa7b2" stroke-width="2"/>
+  <path d="M480,60 a8,8 0 0 1 8,-8 h344 a8,8 0 0 1 8,8 v20 h-360 z" fill="#eef4fa"/>
+  <line x1="480" y1="80" x2="840" y2="80" stroke="#9aa7b2" stroke-width="1.5"/>
+  <g fill="#9aa7b2"><circle cx="496" cy="66" r="4"/><circle cx="510" cy="66" r="4"/><circle cx="524" cy="66" r="4"/></g>
+
+  <rect x="492" y="92" width="200" height="14" rx="4" fill="#397BB8" opacity="0.75"/>
+  <g fill="#d7e1ea">
+    <rect x="492" y="118" width="200" height="9" rx="4"/>
+    <rect x="492" y="136" width="200" height="9" rx="4"/>
+    <rect x="492" y="154" width="170" height="9" rx="4"/>
+    <rect x="492" y="172" width="200" height="9" rx="4"/>
+  </g>
+  <rect x="706" y="92" width="118" height="89" rx="5" fill="#f5f9fc" stroke="#dbe6f0"/>
+  <circle cx="730" cy="116" r="8" fill="#c3d5e6"/>
+  <path d="M716,166 l24,-30 l19,23 l15,-17 l34,39 z" fill="#c3d5e6"/>
+
+  <text x="480" y="230" fill="#23303a" font-size="16" font-weight="bold">Browser</text>
+  <rect x="684" y="212" width="156" height="26" rx="13" fill="#5b6b78"/>
+  <text x="762" y="230" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">just displays HTML</text>
+
+  <line x1="590" y1="246" x2="590" y2="312" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <line x1="730" y1="312" x2="730" y2="246" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <text x="660" y="270" fill="#0097A7" font-size="15" font-weight="bold" text-anchor="middle">GET /orders</text>
+  <text x="660" y="292" fill="#5b6b78" font-size="15" text-anchor="middle">whole HTML page</text>
+
+  <rect x="510" y="320" width="300" height="76" rx="8" fill="#397BB8"/>
+  <text x="660" y="348" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Web Server</text>
+  <text x="660" y="372" fill="#d6e6f5" font-size="14" text-anchor="middle">HTML template with SQL inside it</text>
+
+  <line x1="660" y1="404" x2="660" y2="586" stroke="#2E9E8E" stroke-width="3" marker-end="url(#arwg)"/>
+  <rect x="520" y="424" width="280" height="52" rx="6" fill="#ffffff" stroke="#2E9E8E" stroke-width="2"/>
+  <text x="660" y="444" fill="#5b6b78" font-size="12" text-anchor="middle">inside the template</text>
+  <text x="660" y="466" fill="#23303a" font-family="'Courier New', monospace" font-size="14" text-anchor="middle">SELECT * FROM orders</text>
+  <text x="674" y="530" fill="#2E9E8E" font-size="15" font-weight="bold">talks to the DB directly</text>
+
+  <path d="M585,590 v56 a75,16 0 0 0 150,0 v-56 z" fill="#e8f4f2" stroke="#2E9E8E" stroke-width="2"/>
+  <ellipse cx="660" cy="590" rx="75" ry="16" fill="#ffffff" stroke="#2E9E8E" stroke-width="2"/>
+  <text x="660" y="634" fill="#23303a" font-size="17" font-weight="bold" text-anchor="middle">Database</text>
+
+  <!-- ============ 3. SERVER-RENDERED, TEMPLATE CALLS AN API ============ -->
+  <text x="1100" y="30" fill="#397BB8" font-size="23" font-weight="bold" text-anchor="middle">Server-Rendered — through an API</text>
+
+  <rect x="920" y="52" width="360" height="150" rx="8" fill="#ffffff" stroke="#9aa7b2" stroke-width="2"/>
+  <path d="M920,60 a8,8 0 0 1 8,-8 h344 a8,8 0 0 1 8,8 v20 h-360 z" fill="#eef4fa"/>
+  <line x1="920" y1="80" x2="1280" y2="80" stroke="#9aa7b2" stroke-width="1.5"/>
+  <g fill="#9aa7b2"><circle cx="936" cy="66" r="4"/><circle cx="950" cy="66" r="4"/><circle cx="964" cy="66" r="4"/></g>
+
+  <rect x="932" y="92" width="200" height="14" rx="4" fill="#397BB8" opacity="0.75"/>
+  <g fill="#d7e1ea">
+    <rect x="932" y="118" width="200" height="9" rx="4"/>
+    <rect x="932" y="136" width="200" height="9" rx="4"/>
+    <rect x="932" y="154" width="170" height="9" rx="4"/>
+    <rect x="932" y="172" width="200" height="9" rx="4"/>
+  </g>
+  <rect x="1146" y="92" width="118" height="89" rx="5" fill="#f5f9fc" stroke="#dbe6f0"/>
+  <circle cx="1170" cy="116" r="8" fill="#c3d5e6"/>
+  <path d="M1156,166 l24,-30 l19,23 l15,-17 l34,39 z" fill="#c3d5e6"/>
+
+  <text x="920" y="230" fill="#23303a" font-size="16" font-weight="bold">Browser</text>
+  <rect x="1124" y="212" width="156" height="26" rx="13" fill="#5b6b78"/>
+  <text x="1202" y="230" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">just displays HTML</text>
+
+  <line x1="1030" y1="246" x2="1030" y2="312" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <line x1="1170" y1="312" x2="1170" y2="246" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <text x="1100" y="270" fill="#0097A7" font-size="15" font-weight="bold" text-anchor="middle">GET /orders</text>
+  <text x="1100" y="292" fill="#5b6b78" font-size="15" text-anchor="middle">whole HTML page</text>
+
+  <rect x="950" y="320" width="300" height="76" rx="8" fill="#397BB8"/>
+  <text x="1100" y="348" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">Web Server</text>
+  <text x="1100" y="372" fill="#d6e6f5" font-size="14" text-anchor="middle">HTML template — no SQL</text>
+
+  <line x1="1060" y1="406" x2="1060" y2="448" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <line x1="1140" y1="448" x2="1140" y2="406" stroke="#278FD8" stroke-width="3" marker-end="url(#arw)"/>
+  <text x="1156" y="422" fill="#0097A7" font-size="14" font-weight="bold">GET /api/orders</text>
+  <text x="1156" y="442" fill="#5b6b78" font-size="14">JSON data</text>
+
+  <rect x="950" y="456" width="300" height="76" rx="8" fill="#278FD8"/>
+  <text x="1100" y="486" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">API Server</text>
+  <text x="1100" y="510" fill="#eaf4fd" font-size="14" text-anchor="middle">the only thing that knows SQL</text>
+
+  <line x1="1100" y1="540" x2="1100" y2="586" stroke="#2E9E8E" stroke-width="3" marker-end="url(#arwg)"/>
+  <text x="1114" y="568" fill="#2E9E8E" font-size="15" font-weight="bold">queries</text>
+
+  <path d="M1025,590 v56 a75,16 0 0 0 150,0 v-56 z" fill="#e8f4f2" stroke="#2E9E8E" stroke-width="2"/>
+  <ellipse cx="1100" cy="590" rx="75" ry="16" fill="#ffffff" stroke="#2E9E8E" stroke-width="2"/>
+  <text x="1100" y="634" fill="#23303a" font-size="17" font-weight="bold" text-anchor="middle">Database</text>
+</svg>

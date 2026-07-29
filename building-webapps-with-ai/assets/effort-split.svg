@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1200 252" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif"
+     role="img" aria-label="A single bar split into three blocks: specify and test are equal and small, while build is twice their combined length">
+  <defs>
+    <clipPath id="barclip">
+      <rect x="60" y="64" width="1080" height="124" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- 1080 units split 1 : 4 : 1, so build = 2 x (specify + test) -->
+  <g clip-path="url(#barclip)">
+    <rect x="60"  y="64" width="180" height="124" fill="#2E9E8E"/>
+    <rect x="240" y="64" width="720" height="124" fill="#d97a1e"/>
+    <rect x="960" y="64" width="180" height="124" fill="#c0392b"/>
+  </g>
+
+  <line x1="240" y1="64" x2="240" y2="188" stroke="#ffffff" stroke-width="5"/>
+  <line x1="960" y1="64" x2="960" y2="188" stroke="#ffffff" stroke-width="5"/>
+  <rect x="60" y="64" width="1080" height="124" rx="16" fill="none" stroke="#23303a" stroke-width="3.5"/>
+
+  <text x="150"  y="126" text-anchor="middle" dominant-baseline="central"
+        font-size="23" font-weight="800" fill="#ffffff" letter-spacing="1.4">SPECIFY</text>
+  <text x="600"  y="126" text-anchor="middle" dominant-baseline="central"
+        font-size="38" font-weight="800" fill="#ffffff" letter-spacing="2.5">BUILD</text>
+  <text x="1050" y="126" text-anchor="middle" dominant-baseline="central"
+        font-size="23" font-weight="800" fill="#ffffff" letter-spacing="1.4">VERIFY</text>
+
+</svg>

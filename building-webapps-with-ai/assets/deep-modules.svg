@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1280 680" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Four deep modules, each hiding a large implementation behind a narrow public API, wired together by six dependencies with no cycles">
+
+  <defs>
+    <marker id="dm-arw" markerWidth="9" markerHeight="9" refX="7.5" refY="3" orient="auto">
+      <path d="M0,0 L7.5,3 L0,6 Z" fill="#2E9E8E"/>
+    </marker>
+  </defs>
+
+  <rect x="150" y="48" width="980" height="66" rx="13" fill="#eef5fb" stroke="#397BB8" stroke-width="2.5"/>
+  <text x="640" y="82" text-anchor="middle" dominant-baseline="central" font-size="23" font-weight="800" fill="#23303a" letter-spacing="1">application</text>
+  <rect x="150" y="200" width="290" height="250" rx="14" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.8"/>
+  <rect x="227" y="181" width="136" height="38" rx="10" fill="#2E9E8E"/>
+  <text x="295" y="201" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="1.5">API</text>
+  <text x="295" y="256" text-anchor="middle" font-size="27" font-weight="800" fill="#397BB8">orders</text>
+  <text x="295" y="282" text-anchor="middle" font-size="16" fill="#5b6b78">place() · cancel() · quote()</text>
+  <rect x="170" y="298" width="250" height="130" rx="9" fill="#ffffff" stroke="#b9cbdb" stroke-width="2" stroke-dasharray="7 6"/>
+  <rect x="188" y="316" width="184" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="188" y="337" width="137" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="188" y="358" width="197" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="188" y="378" width="111" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <text x="402" y="415" text-anchor="end" font-size="15" fill="#5b6b78" font-style="italic">internals · hidden</text>
+  <rect x="495" y="200" width="290" height="250" rx="14" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.8"/>
+  <rect x="572" y="181" width="136" height="38" rx="10" fill="#2E9E8E"/>
+  <text x="640" y="201" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="1.5">API</text>
+  <text x="640" y="256" text-anchor="middle" font-size="27" font-weight="800" fill="#397BB8">events</text>
+  <text x="640" y="282" text-anchor="middle" font-size="16" fill="#5b6b78">addTicket() · setLimit()</text>
+  <rect x="515" y="298" width="250" height="130" rx="9" fill="#ffffff" stroke="#b9cbdb" stroke-width="2" stroke-dasharray="7 6"/>
+  <rect x="533" y="316" width="184" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="533" y="337" width="137" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="533" y="358" width="197" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="533" y="378" width="111" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <text x="747" y="415" text-anchor="end" font-size="15" fill="#5b6b78" font-style="italic">internals · hidden</text>
+  <rect x="840" y="200" width="290" height="250" rx="14" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.8"/>
+  <rect x="917" y="181" width="136" height="38" rx="10" fill="#2E9E8E"/>
+  <text x="985" y="201" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="1.5">API</text>
+  <text x="985" y="256" text-anchor="middle" font-size="27" font-weight="800" fill="#397BB8">billing</text>
+  <text x="985" y="282" text-anchor="middle" font-size="16" fill="#5b6b78">charge() · refund()</text>
+  <rect x="860" y="298" width="250" height="130" rx="9" fill="#ffffff" stroke="#b9cbdb" stroke-width="2" stroke-dasharray="7 6"/>
+  <rect x="878" y="316" width="184" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="878" y="337" width="137" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="878" y="358" width="197" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <rect x="878" y="378" width="111" height="12" rx="5" fill="#dce8f2" opacity=".85"/>
+  <text x="1092" y="415" text-anchor="end" font-size="15" fill="#5b6b78" font-style="italic">internals · hidden</text>
+  <rect x="340" y="520" width="600" height="112" rx="14" fill="#f7fbfe" stroke="#397BB8" stroke-width="2.8"/>
+  <rect x="572" y="501" width="136" height="38" rx="10" fill="#2E9E8E"/>
+  <text x="640" y="521" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="800" fill="#ffffff" letter-spacing="1.5">API</text>
+  <text x="640" y="582" text-anchor="middle" font-size="27" font-weight="800" fill="#397BB8">platform</text>
+  <text x="640" y="608" text-anchor="middle" font-size="16" fill="#5b6b78">db · queue · log · config</text>
+  <path d="M 295 114 V 174" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+  <path d="M 640 114 V 174" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+  <path d="M 985 114 V 174" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+  <path d="M 295 450 C 295 476 640 476 605 496" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+  <path d="M 640 450 V 494" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+  <path d="M 985 450 C 985 476 640 476 675 496" fill="none" stroke="#2E9E8E" stroke-width="3" marker-end="url(#dm-arw)"/>
+</svg>

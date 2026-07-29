@@ -1,0 +1,20 @@
+<svg viewBox="0 0 1200 252" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif"
+     role="img" aria-label="The same bar reshaped as a dumbbell: specify and test have grown into heavy end blocks while build has shrunk to a thin connecting bar">
+
+  <!-- thin connecting bar: build has shrunk -->
+  <rect x="382" y="101" width="436" height="50" rx="8"
+        fill="#d97a1e" stroke="#23303a" stroke-width="3.5"/>
+  <text x="600" y="127" text-anchor="middle" dominant-baseline="central"
+        font-size="22" font-weight="800" fill="#ffffff" letter-spacing="1.8">BUILD</text>
+
+  <!-- heavy ends: specify and test have grown -->
+  <rect x="60" y="46" width="330" height="160" rx="18"
+        fill="#2E9E8E" stroke="#23303a" stroke-width="3.5"/>
+  <text x="225" y="127" text-anchor="middle" dominant-baseline="central"
+        font-size="32" font-weight="800" fill="#ffffff" letter-spacing="2">SPECIFY</text>
+
+  <rect x="810" y="46" width="330" height="160" rx="18"
+        fill="#c0392b" stroke="#23303a" stroke-width="3.5"/>
+  <text x="975" y="127" text-anchor="middle" dominant-baseline="central"
+        font-size="32" font-weight="800" fill="#ffffff" letter-spacing="2">VERIFY</text>
+</svg>

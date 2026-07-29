@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1000 440" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="46" height="46" fill="#278FD8" opacity="0.16" stroke="#278FD8" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1000" height="440" fill="#ffffff"/>
+
+  <!-- LEFT: n x n attention grid -->
+  <text x="240" y="60" fill="#397BB8" font-size="22" font-weight="bold" text-anchor="middle">every token attends to every token</text>
+  <rect x="90" y="90" width="300" height="300" fill="url(#grid)"/>
+  <text x="240" y="424" fill="#23303a" font-size="24" text-anchor="middle"><tspan font-weight="bold">n</tspan> tokens &#215; <tspan font-weight="bold">n</tspan> tokens = <tspan fill="#397BB8" font-weight="bold">n&#178;</tspan></text>
+
+  <!-- RIGHT: quadratic cost curve -->
+  <text x="770" y="60" fill="#397BB8" font-size="22" font-weight="bold" text-anchor="middle">cost = length&#178;</text>
+  <line x1="570" y1="380" x2="965" y2="380" stroke="#5b6b78" stroke-width="2"/>
+  <line x1="570" y1="380" x2="570" y2="80"  stroke="#5b6b78" stroke-width="2"/>
+  <!-- guide lines -->
+  <line x1="760" y1="380" x2="760" y2="300" stroke="#5b6b78" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="570" y1="300" x2="760" y2="300" stroke="#5b6b78" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="950" y1="380" x2="950" y2="95"  stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="570" y1="95"  x2="950" y2="95"  stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- curve y = x^2 -->
+  <polyline points="570,380 665,361 760,300 855,198 950,95" fill="none" stroke="#397BB8" stroke-width="5"/>
+  <circle cx="760" cy="300" r="7" fill="#397BB8"/>
+  <circle cx="950" cy="95"  r="7" fill="#c0392b"/>
+  <text x="760" y="402" fill="#23303a" font-size="19" text-anchor="middle">n</text>
+  <text x="950" y="402" fill="#23303a" font-size="19" text-anchor="middle">2n</text>
+  <text x="775" y="150" fill="#c0392b" font-size="19" font-weight="bold" text-anchor="middle">2&#215; length &#8594; 4&#215; cost</text>
+  <text x="770" y="424" fill="#23303a" font-size="18" text-anchor="middle">context length &#8594;</text>
+  <text x="548" y="235" fill="#23303a" font-size="18" text-anchor="middle" transform="rotate(-90 548 235)">CPU &amp; memory &#8593;</text>
+</svg>
