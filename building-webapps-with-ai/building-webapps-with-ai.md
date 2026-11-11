@@ -89,6 +89,12 @@ section.lead .who {
   position: absolute; left: 72px; top: 56px;
   font-size: 26px; line-height: 1.5; color: var(--esp-blue);
 }
+/* Cartoon filling the white space below the name */
+section.lead .lead-pic {
+  position: absolute; left: 72px; top: 170px;
+  width: 330px;
+}
+
 /* Esparter mark sitting on the blue shelf of the ribbon image */
 section.lead .lead-logo {
   position: absolute; right: 60px; bottom: 46px;
@@ -286,6 +292,24 @@ small { color: var(--esp-grey); }
 .ctx .layer { background: #eef5fb; border-left: 6px solid var(--esp-bright); border-radius: 6px; padding: 10px 16px; margin: 8px 0; font-size: 21px; }
 .ctx .layer b { color: var(--esp-blue); }
 .ctx .layer small { color: var(--esp-grey); }
+
+/* ---------- Very large centred link ---------- */
+.biglink { text-align: center; margin: 18px 0 0; }
+.biglink a { color: var(--esp-bright); font-size: 40px; font-weight: 800; text-decoration: none; }
+
+/* ---------- Two pictures side by side ---------- */
+.pair { display: flex; gap: 44px; align-items: center; justify-content: center; margin-top: 8px; }
+.pair p { margin: 0; }
+.pair img { border-radius: 8px; box-shadow: 0 6px 18px rgba(33,72,107,.18); }
+
+/* ---------- Labelled arrow between a pair of images ---------- */
+.cope { display: flex; flex-direction: column; align-items: center; gap: 10px; flex: none; }
+.cope .lbl { color: var(--esp-red); font-size: 22px; font-weight: 800; white-space: nowrap; }
+.cope svg { width: 130px; height: 34px; }
+
+/* ---------- Oversized single numeral ---------- */
+.bigzero { display: flex; align-items: center; justify-content: center; height: 480px; }
+.bigzero span { color: var(--esp-red); font-size: 620px; font-weight: 800; line-height: 0.78; }
 </style>
 
 <!-- _class: lead -->
@@ -294,6 +318,8 @@ small { color: var(--esp-grey); }
 # Building WebApps<br>with AI tools
 
 <div class="who">James Turner<br>Technical Director, Esparter</div>
+
+<img class="lead-pic" src="assets/meaningless-stats.png" alt="Museum of Meaningless Metrics cartoon">
 
 <img class="lead-logo" src="assets/esparter-logo.png" alt="Esparter">
 
@@ -322,13 +348,44 @@ small { color: var(--esp-grey); }
 
 ---
 
+## Lines of PHP I have written
+
+<div class="bigzero"><span>0</span></div>
+
+<div class="nav"><a href="#2" title="Previous slide">&lsaquo;</a><a href="#4" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## What we'll cover
+
+<div class="props">
+  <div class="prop"><div class="prop-num">1</div><div class="prop-text">How LLMs actually work<small>Vectors, attention, and why context is everything</small></div></div>
+  <div class="prop"><div class="prop-num">2</div><div class="prop-text">Some pitfalls<small>Where these tools fall down, and how to spot it</small></div></div>
+  <div class="prop"><div class="prop-num">3</div><div class="prop-text">Building web apps with it<small>Specify, build, verify, deploy</small></div></div>
+  <div class="prop"><div class="prop-num">4</div><div class="prop-text">Summary and questions<small>AI is an amplifier — it magnifies the discipline you already have</small></div></div>
+</div>
+
+<div class="nav"><a href="#3" title="Previous slide">&lsaquo;</a><a href="#5" title="Next slide">&rsaquo;</a></div>
+
+---
+
 <!-- _class: section -->
 
 # First — how LLMs actually work
 
 Three ideas that explain _why_ these tools behave the way they do — and how to get the best out of them.
 
-<div class="nav"><a href="#2" title="Previous slide">&lsaquo;</a><a href="#4" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#4" title="Previous slide">&lsaquo;</a><a href="#6" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## 3brown1blue
+
+![w:720 center](assets/3brown-1blue.png)
+
+<div class="biglink"><a href="https://www.youtube.com/3blue1brown">https://www.youtube.com/3blue1brown</a></div>
+
+<div class="nav"><a href="#5" title="Previous slide">&lsaquo;</a><a href="#7" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -338,7 +395,7 @@ Three ideas that explain _why_ these tools behave the way they do — and how to
 
 Every word becomes a point in space — **similar meanings sit close, and relationships become directions**: `king − man + woman ≈ queen`.
 
-<div class="nav"><a href="#3" title="Previous slide">&lsaquo;</a><a href="#5" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#6" title="Previous slide">&lsaquo;</a><a href="#8" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -359,7 +416,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
   </div>
 </div>
 
-<div class="nav"><a href="#4" title="Previous slide">&lsaquo;</a><a href="#6" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#7" title="Previous slide">&lsaquo;</a><a href="#9" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -367,7 +424,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:940 center](assets/cost-n2.svg)
 
-<div class="nav"><a href="#5" title="Previous slide">&lsaquo;</a><a href="#7" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#8" title="Previous slide">&lsaquo;</a><a href="#10" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -375,15 +432,15 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:920 center](assets/dumb-smart-zone.svg)
 
-<div class="nav"><a href="#6" title="Previous slide">&lsaquo;</a><a href="#8" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#9" title="Previous slide">&lsaquo;</a><a href="#11" title="Next slide">&rsaquo;</a></div>
 
 ---
 
-## OOOPs
+## OOOPs - forgets
 
 ![w:1000 center](assets/claude-snafu/claude-ignore-instructions.png)
 
-<div class="nav"><a href="#7" title="Previous slide">&lsaquo;</a><a href="#9" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#10" title="Previous slide">&lsaquo;</a><a href="#12" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -402,7 +459,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 <div class="legend" style="margin-top:14px">Good prompting packing the SMART zone.</div>
 
-<div class="nav"><a href="#8" title="Previous slide">&lsaquo;</a><a href="#10" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#11" title="Previous slide">&lsaquo;</a><a href="#13" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -410,17 +467,27 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:760 center](assets/serverside-skill.png)
 
-<div class="nav"><a href="#9" title="Previous slide">&lsaquo;</a><a href="#11" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#12" title="Previous slide">&lsaquo;</a><a href="#14" title="Next slide">&rsaquo;</a></div>
 
 ---
 
-## OOOOPs — Still
+<!-- _class: section -->
+
+# Some pitfalls
+
+Where these tools fall down — and what it looks like when they do.
+
+<div class="nav"><a href="#13" title="Previous slide">&lsaquo;</a><a href="#15" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## OOOOPs — Skills still ignored
 
 ![w:1000 center](assets/claude-snafu/must-use-typecheck-macro.png)
 
 ![w:1000 center](assets/claude-snafu/type-macro-excuse.png)
 
-<div class="nav"><a href="#10" title="Previous slide">&lsaquo;</a><a href="#12" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#14" title="Previous slide">&lsaquo;</a><a href="#16" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -428,7 +495,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:850 center](assets/claude-snafu/bad-training-data.png)
 
-<div class="nav"><a href="#11" title="Previous slide">&lsaquo;</a><a href="#13" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#15" title="Previous slide">&lsaquo;</a><a href="#17" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -436,15 +503,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:850 center](assets/claude-snafu/does-not-understand.png)
 
-<div class="nav"><a href="#12" title="Previous slide">&lsaquo;</a><a href="#14" title="Next slide">&rsaquo;</a></div>
-
----
-
-## OOOOPs — Code bloat
-
-![w:1000 center](assets/claude-snafu/code-bloat.png)
-
-<div class="nav"><a href="#13" title="Previous slide">&lsaquo;</a><a href="#15" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#16" title="Previous slide">&lsaquo;</a><a href="#18" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -452,7 +511,37 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:850 center](assets/claude-snafu/frequency-bias.png)
 
-<div class="nav"><a href="#14" title="Previous slide">&lsaquo;</a><a href="#16" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#17" title="Previous slide">&lsaquo;</a><a href="#19" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## OOOOPs — Code bloat
+
+![w:1000 center](assets/claude-snafu/code-bloat.png)
+
+<div class="nav"><a href="#18" title="Previous slide">&lsaquo;</a><a href="#20" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## OOOOPs - addition bias
+
+![w:850 center](assets/llm-additive-bias.png)
+
+<div class="nav"><a href="#19" title="Previous slide">&lsaquo;</a><a href="#21" title="Next slide">&rsaquo;</a></div>
+
+---
+
+## Rube Goldberg, Heath Robinson
+
+<div class="pair">
+
+![w:500 a Rube Goldberg machine](assets/rube-goldberg.png)
+
+![w:320 a Heath Robinson contraption](assets/heath-robinson.png)
+
+</div>
+
+<div class="nav"><a href="#20" title="Previous slide">&lsaquo;</a><a href="#22" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -460,7 +549,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 ![w:430 center](assets/shoot-in-foot%20Small.jpeg)
 
-<div class="nav"><a href="#15" title="Previous slide">&lsaquo;</a><a href="#17" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#21" title="Previous slide">&lsaquo;</a><a href="#23" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -470,7 +559,7 @@ Every word becomes a point in space — **similar meanings sit close, and relati
 
 How I actually put this to work day to day.
 
-<div class="nav"><a href="#16" title="Previous slide">&lsaquo;</a><a href="#18" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#22" title="Previous slide">&lsaquo;</a><a href="#24" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -498,7 +587,7 @@ How I actually put this to work day to day.
 </div>
 </div>
 
-<div class="nav"><a href="#17" title="Previous slide">&lsaquo;</a><a href="#19" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#23" title="Previous slide">&lsaquo;</a><a href="#25" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -511,7 +600,7 @@ How I actually put this to work day to day.
 - <span class="pill verify">VERIFY + FIX</span> <strong class="warn">GUARD RAILS</strong>
 - <span class="pill deploy">DEPLOY</span>
 
-<div class="nav"><a href="#18" title="Previous slide">&lsaquo;</a><a href="#20" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#24" title="Previous slide">&lsaquo;</a><a href="#26" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -521,7 +610,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/members-brief.png)
 
-<div class="nav"><a href="#19" title="Previous slide">&lsaquo;</a><a href="#21" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#25" title="Previous slide">&lsaquo;</a><a href="#27" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -531,7 +620,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/grill-with-docs.png)
 
-<div class="nav"><a href="#20" title="Previous slide">&lsaquo;</a><a href="#22" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#26" title="Previous slide">&lsaquo;</a><a href="#28" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -543,7 +632,7 @@ How I actually put this to work day to day.
 
 <div class="aka">AKA <b>Ubiquitous Language</b> — <i>Domain Driven Design</i>, Eric Evans</div>
 
-<div class="nav"><a href="#21" title="Previous slide">&lsaquo;</a><a href="#23" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#27" title="Previous slide">&lsaquo;</a><a href="#29" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -553,7 +642,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/to-prd.png)
 
-<div class="nav"><a href="#22" title="Previous slide">&lsaquo;</a><a href="#24" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#28" title="Previous slide">&lsaquo;</a><a href="#30" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -563,7 +652,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/member-prd.png)
 
-<div class="nav"><a href="#23" title="Previous slide">&lsaquo;</a><a href="#25" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#29" title="Previous slide">&lsaquo;</a><a href="#31" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -573,7 +662,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/to-issues.png)
 
-<div class="nav"><a href="#24" title="Previous slide">&lsaquo;</a><a href="#26" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#30" title="Previous slide">&lsaquo;</a><a href="#32" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -583,7 +672,7 @@ How I actually put this to work day to day.
 
 ![w:560 center](assets/edit-member-issue.png)
 
-<div class="nav"><a href="#25" title="Previous slide">&lsaquo;</a><a href="#27" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#31" title="Previous slide">&lsaquo;</a><a href="#33" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -593,7 +682,7 @@ How I actually put this to work day to day.
 
 ![w:475 center](assets/ralph-wiggum.png)
 
-<div class="nav"><a href="#26" title="Previous slide">&lsaquo;</a><a href="#28" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#32" title="Previous slide">&lsaquo;</a><a href="#34" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -618,7 +707,7 @@ How I actually put this to work day to day.
   <div class="sbadge tool" style="--a:-8deg"><span class="acr">Keyword-Driven Testing</span></div>
 </div>
 
-<div class="nav"><a href="#27" title="Previous slide">&lsaquo;</a><a href="#29" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#33" title="Previous slide">&lsaquo;</a><a href="#35" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -628,7 +717,7 @@ How I actually put this to work day to day.
 
 ![w:900 center](assets/spa-vs-server-rendered.svg)
 
-<div class="nav"><a href="#28" title="Previous slide">&lsaquo;</a><a href="#30" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#34" title="Previous slide">&lsaquo;</a><a href="#36" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -661,19 +750,19 @@ How I actually put this to work day to day.
   </div>
 </div>
 
-<div class="nav"><a href="#29" title="Previous slide">&lsaquo;</a><a href="#31" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#35" title="Previous slide">&lsaquo;</a><a href="#37" title="Next slide">&rsaquo;</a></div>
 
 ---
 
 <div class="badge verify">VERIFY</div>
 
-## Example Spec Test
+## Example Spec Test (PEST testing framework ?)
 
 ![w:860 center](assets/executable-spec.png)
 
 <div class="capline">Tests the API</div>
 
-<div class="nav"><a href="#30" title="Previous slide">&lsaquo;</a><a href="#32" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#36" title="Previous slide">&lsaquo;</a><a href="#38" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -685,7 +774,7 @@ How I actually put this to work day to day.
 
 <div class="warnline">Make sure AI does not break module architecture</div>
 
-<div class="nav"><a href="#31" title="Previous slide">&lsaquo;</a><a href="#33" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#37" title="Previous slide">&lsaquo;</a><a href="#39" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -695,7 +784,7 @@ How I actually put this to work day to day.
 
 ![w:660 center](assets/view-with-tunnel-vision-704x472.jpg)
 
-<div class="nav"><a href="#32" title="Previous slide">&lsaquo;</a><a href="#34" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#38" title="Previous slide">&lsaquo;</a><a href="#40" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -704,7 +793,7 @@ How I actually put this to work day to day.
 ## Other verification
 
 <div class="props tight">
-  <div class="prop"><div class="prop-num">1</div><div class="prop-text">TypeScript / ESLint</div></div>
+  <div class="prop"><div class="prop-num">1</div><div class="prop-text">TypeScript / ESLint (PHP Stan ??)</div></div>
   <div class="prop"><div class="prop-num">2</div><div class="prop-text">Look for duplication</div></div>
   <div class="prop"><div class="prop-num">3</div><div class="prop-text">Create intention-revealing names for functions</div></div>
   <div class="prop"><div class="prop-num">4</div><div class="prop-text">Group related functions in the same file</div></div>
@@ -715,7 +804,7 @@ How I actually put this to work day to day.
 
 <div class="capline">Automate with skills and agents</div>
 
-<div class="nav"><a href="#33" title="Previous slide">&lsaquo;</a><a href="#35" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#39" title="Previous slide">&lsaquo;</a><a href="#41" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -723,13 +812,23 @@ How I actually put this to work day to day.
 
 ## Guard rails off
 
-<div class="roads">
+<div class="pair">
 
-![w:560 entropy](assets/entropy.png)
+![h:300 entropy](assets/entropy.png)
+
+<div class="cope">
+  <div class="lbl">LLM can't cope</div>
+  <svg viewBox="0 0 130 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <line x1="2" y1="17" x2="104" y2="17" stroke="#c0392b" stroke-width="9" stroke-linecap="round"/>
+    <polygon points="100,2 128,17 100,32" fill="#c0392b"/>
+  </svg>
+</div>
+
+![h:300 an explosion](assets/explosion.svg)
 
 </div>
 
-<div class="nav"><a href="#34" title="Previous slide">&lsaquo;</a><a href="#36" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#40" title="Previous slide">&lsaquo;</a><a href="#42" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -737,13 +836,15 @@ How I actually put this to work day to day.
 
 ## Integrate Code
 
+### Larger code changes than humans
+
 <div class="roads">
 
 ![w:560 continuous integration](assets/ContinuousIntegration.png)
 
 </div>
 
-<div class="nav"><a href="#35" title="Previous slide">&lsaquo;</a><a href="#37" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#41" title="Previous slide">&lsaquo;</a><a href="#43" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -760,20 +861,15 @@ How I actually put this to work day to day.
 
 </div>
 <div class="entropy">
-<div class="crossed">
 
-![w:300 a secret agent](assets/mole-spy.jpg)
+<div class="statement">Build and run scripts</div>
 
-<svg class="x" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-  <line x1="7" y1="7" x2="93" y2="93"/>
-  <line x1="93" y1="7" x2="7" y2="93"/>
-</svg>
+<div class="warnline">DON'T give the harness production access</div>
 
 </div>
 </div>
-</div>
 
-<div class="nav"><a href="#36" title="Previous slide">&lsaquo;</a><a href="#38" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#42" title="Previous slide">&lsaquo;</a><a href="#44" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -791,7 +887,7 @@ How I actually put this to work day to day.
 
 </div>
 
-<div class="nav"><a href="#37" title="Previous slide">&lsaquo;</a><a href="#39" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#43" title="Previous slide">&lsaquo;</a><a href="#45" title="Next slide">&rsaquo;</a></div>
 
 ---
 
@@ -805,13 +901,13 @@ How I actually put this to work day to day.
 
 </div>
 
-<div class="nav"><a href="#38" title="Previous slide">&lsaquo;</a><a href="#40" title="Next slide">&rsaquo;</a></div>
+<div class="nav"><a href="#44" title="Previous slide">&lsaquo;</a><a href="#46" title="Next slide">&rsaquo;</a></div>
 
 ---
 
 <!-- _class: section -->
 
-# AI is an amplifier
+# Summary and questions
 
 <div class="ampl">
 
@@ -823,4 +919,4 @@ How I actually put this to work day to day.
 
 <img class="amp-pic" src="assets/amplifier.png" alt="a hi-fi amplifier">
 
-<div class="nav"><a href="#39" title="Previous slide">&lsaquo;</a></div>
+<div class="nav"><a href="#45" title="Previous slide">&lsaquo;</a></div>
